@@ -29,11 +29,8 @@ Every `SKILL.md` token is injected into context on every invocation — wasted t
 ## Installation
 
 ```bash
-git clone https://github.com/bma-d/skill-optimiser.git /tmp/skill-optimiser \
-  && mkdir -p ~/.claude/skills \
-  && cp -r /tmp/skill-optimiser/skill-optimiser ~/.claude/skills/skill-optimiser \
-  && rm -rf /tmp/skill-optimiser \
-  && echo "Installed to ~/.claude/skills/skill-optimiser"
+mkdir -p ~/.claude/skills && curl -sL https://github.com/bma-d/skill-optimiser/tarball/main \
+  | tar -xz --strip-components=1 -C ~/.claude/skills --include='*/skill-optimiser/*'
 ```
 
 ## Usage
