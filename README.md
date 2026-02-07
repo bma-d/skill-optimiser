@@ -28,10 +28,12 @@ Every `SKILL.md` token is injected into context on every invocation — wasted t
 
 ## Installation
 
-Copy the `skill-optimiser/` directory into your Claude Code skills folder:
-
 ```bash
-cp -r skill-optimiser/ ~/.claude/skills/skill-optimiser/
+git clone https://github.com/bma-d/skill-optimiser.git /tmp/skill-optimiser \
+  && mkdir -p ~/.claude/skills \
+  && cp -r /tmp/skill-optimiser/skill-optimiser ~/.claude/skills/skill-optimiser \
+  && rm -rf /tmp/skill-optimiser \
+  && echo "Installed to ~/.claude/skills/skill-optimiser"
 ```
 
 ## Usage
